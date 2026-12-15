@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDIT: page title + description (shows in Google results and link previews) -->
+  <title>Mary Ajemyan | Mechanical &amp; Aerospace Engineer</title>
+  <meta name="description" content="Portfolio of Mary Ajemyan, a mechanical and aerospace engineer. Projects, experience and education.">
+  <meta property="og:title" content="Mary Ajemyan | Mechanical &amp; Aerospace Engineer">
+  <meta property="og:description" content="Projects, experience and education.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Tinos:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark">MA</span> Mary Ajemyan</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Mechanical &amp; Aerospace Engineer · Los Angeles, CA</p>
+          <h1>Mary Ajemyan</h1>
+          <!-- EDIT: one or two sentences on what you do and what you're looking for -->
+          <p class="lede">
+            I design flight hardware, from early concept through analysis and test.
+            Currently pursuing an M.S. in Astronautical Engineering at USC, with
+            internship experience at NASA JPL, CRANE Aerospace and Heart Aerospace.
+          </p>
+          <div class="hero-actions">
+            <!-- EDIT: put your resume PDF at assets/Mary_Ajemyan_Resume.pdf -->
+            <a class="btn btn-primary" href="assets/Mary_Ajemyan_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+            <a class="btn btn-ghost" href="#projects">See projects →</a>
+          </div>
+        </div>
+
+        <!-- "Spec sheet" card -->
+        <aside class="spec reveal" aria-label="Quick facts">
+          <div class="spec-head">
+            <span class="mono">SPEC SHEET</span>
+            <span class="status"><i></i>Open to roles</span>
+          </div>
+          <dl>
+            <div><dt>Focus</dt><dd>Mechanical design · Electronic packaging</dd></div>  <!-- EDIT -->
+            <div><dt>Education</dt><dd>M.S. Astronautical Eng., USC ('28)<br>B.S. Aerospace + B.S. Mechanical Eng., UC Irvine</dd></div>
+            <div><dt>Experience</dt><dd>NASA JPL · CRANE Aerospace · Heart Aerospace</dd></div>
+            <div><dt>Tools</dt><dd>SolidWorks · NX · ANSYS · MATLAB</dd></div>  <!-- EDIT -->
+            <div><dt>Location</dt><dd>Los Angeles, CA</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div class="section-label reveal">
+          <span class="mono">01</span>
+          <h2>About</h2>
+        </div>
+        <div class="about-body reveal">
+          <!-- EDIT: replace with a real photo at assets/images/headshot.jpg, then swap the div below for:
+               <img class="headshot" src="assets/images/headshot.jpg" alt="Mary Ajemyan"> -->
+          <div class="headshot placeholder">Headshot<br><small>assets/images/headshot.jpg</small></div>
+          <div>
+            <!-- EDIT: 2–3 short paragraphs. What drew you to aerospace, what kind of problems you like, what's next. -->
+            <p>
+              Write 2–3 short paragraphs here. What got you into aerospace? What kinds of
+              engineering problems do you enjoy most (packaging dense electronics, designing
+              for launch loads, thermal management)? What are you looking for next?
+            </p>
+            <p>
+              Keep it personal and specific. One concrete detail (a mission you worked on,
+              a test you'll never forget) is worth more than a list of adjectives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section alt" id="education">
+      <div class="container two-col">
+        <div class="section-label reveal">
+          <span class="mono">02</span>
+          <h2>Education</h2>
+        </div>
+        <div class="edu-list">
+          <div class="edu reveal">
+            <!-- EDIT: crest image. Put it in assets/images/ and replace the placeholder div with:
+                 <img class="edu-crest" src="assets/images/usc-crest.png" alt="USC crest"> -->
+            <div class="edu-crest placeholder">Crest<br><small>usc-crest.png</small></div>
+            <div class="edu-text">
+              <h3>University of Southern California</h3>
+              <p>M.S. Astronautical Engineering</p>
+              <!-- EDIT: optional focus area, GPA, relevant courses -->
+              <p class="muted">Relevant coursework: Spacecraft design, Orbital mechanics, …</p>
+            </div>
+            <span class="mono">Aug 2026 – May 2028 (expected)</span>
+          </div>
+          <div class="edu reveal">
+            <!-- EDIT: crest image, e.g. <img class="edu-crest" src="assets/images/uci-crest.png" alt="UC Irvine crest"> -->
+            <div class="edu-crest placeholder">Crest<br><small>uci-crest.png</small></div>
+            <div class="edu-text">
+              <h3>University of California, Irvine</h3>
+              <p>B.S. Aerospace Engineering · B.S. Mechanical Engineering</p>
+              <!-- EDIT: honors, GPA, activities -->
+              <p class="muted">Honors, activities, senior design team, etc.</p>
+            </div>
+            <span class="mono">Graduated Mar 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section" id="experience">
+      <div class="container two-col">
+        <div class="section-label reveal">
+          <span class="mono">03</span>
+          <h2>Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <!-- ===== COPY THIS <li> BLOCK TO ADD A JOB ===== -->
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="mono">2023 – 2025</span>  <!-- EDIT: dates -->
+              <span class="job-place">Pasadena, CA</span>
+            </div>
+            <div class="job-body">
+              <h3>NASA Jet Propulsion Laboratory</h3>
+              <p class="job-role">Mechanical Engineering Intern</p>  <!-- EDIT: title -->
+              <ul>
+                <!-- EDIT: 2–4 bullets. Start with a verb, end with a result or number. -->
+                <li>Designed [component] for [mission/system], meeting [requirement] with [X]% margin.</li>
+                <li>Ran [analysis type] to verify [what]; results used in [review/decision].</li>
+                <li>Supported [test campaign] including fixture design and data reduction.</li>
+              </ul>
+              <div class="tags"><span>SolidWorks</span><span>FEA</span><span>GD&amp;T</span></div>  <!-- EDIT -->
+            </div>
+          </li>
+          <!-- ===== END BLOCK ===== -->
+
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="mono">Dates</span>
+              <span class="job-place">Location</span>
+            </div>
+            <div class="job-body">
+              <h3>CRANE Aerospace &amp; Electronics</h3>
+              <p class="job-role">Engineering Intern</p>
+              <ul>
+                <li>Bullet describing what you designed, built or analyzed, and the result.</li>
+                <li>Bullet with a measurable outcome (time saved, mass reduced, defects caught).</li>
+              </ul>
+              <div class="tags"><span>Tool</span><span>Skill</span></div>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="mono">Dates</span>
+              <span class="job-place">Location</span>
+            </div>
+            <div class="job-body">
+              <h3>Heart Aerospace</h3>
+              <p class="job-role">Engineering Intern</p>
+              <ul>
+                <li>Bullet describing what you designed, built or analyzed, and the result.</li>
+                <li>Bullet with a measurable outcome.</li>
+              </ul>
+              <div class="tags"><span>Tool</span><span>Skill</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-label inline reveal">
+          <span class="mono">04</span>
+          <h2>Selected projects</h2>
+          <p class="section-sub">Design, analysis and test work from school, internships and on my own.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- ===== COPY THIS <article> BLOCK TO ADD A PROJECT =====
+               Image: put it in assets/images/ and replace the placeholder div with
+               <img src="assets/images/your-image.jpg" alt="Short description">
+               Link: point href at a page you made from projects/project-template.html -->
+          <article class="project featured reveal">
+            <a href="projects/project-template.html" class="project-link">
+              <div class="project-media placeholder">Hero image / CAD render<br><small>assets/images/project-1.jpg</small></div>
+              <div class="project-body">
+                <p class="mono project-kind">Senior design · UC Irvine</p>
+                <h3>Project title goes here</h3>
+                <p>One or two sentences: the problem, what you designed, and why it mattered.</p>
+                <ul class="metrics">
+                  <li><strong>−30%</strong><span>mass vs. baseline</span></li>
+                  <li><strong>2.0</strong><span>min. safety factor</span></li>
+                  <li><strong>5</strong><span>person team</span></li>
+                </ul>
+                <div class="tags"><span>SolidWorks</span><span>ANSYS</span><span>Testing</span></div>
+                <span class="read-more">Read case study →</span>
+              </div>
+            </a>
+          </article>
+          <!-- ===== END BLOCK ===== -->
+
+          <article class="project reveal">
+            <a href="projects/project-template.html" class="project-link">
+              <div class="project-media placeholder">Project image<br><small>assets/images/project-2.jpg</small></div>
+              <div class="project-body">
+                <p class="mono project-kind">Course project · USC</p>
+                <h3>Project title</h3>
+                <p>Short description of the problem and your approach.</p>
+                <div class="tags"><span>MATLAB</span><span>Orbital mechanics</span></div>
+                <span class="read-more">Read more →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project reveal">
+            <a href="projects/project-template.html" class="project-link">
+              <div class="project-media placeholder">Project image<br><small>assets/images/project-3.jpg</small></div>
+              <div class="project-body">
+                <p class="mono project-kind">Club / team project</p>
+                <h3>Project title</h3>
+                <p>Short description of the problem and your approach.</p>
+                <div class="tags"><span>CFD</span><span>Fabrication</span></div>
+                <span class="read-more">Read more →</span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container two-col">
+        <div class="section-label reveal">
+          <span class="mono">05</span>
+          <h2>Skills</h2>
+        </div>
+        <!-- EDIT: keep only what you'd be comfortable being interviewed on -->
+        <div class="skills reveal">
+          <div class="skill-group">
+            <h4>CAD &amp; design</h4>
+            <p>SolidWorks · Siemens NX · CATIA · GD&amp;T · Drawings per ASME Y14.5</p>
+          </div>
+          <div class="skill-group">
+            <h4>Analysis</h4>
+            <p>ANSYS Mechanical · Thermal analysis · Hand calcs · Tolerance stack-ups</p>
+          </div>
+          <div class="skill-group">
+            <h4>Programming</h4>
+            <p>MATLAB · Python · Simulink</p>
+          </div>
+          <div class="skill-group">
+            <h4>Manufacturing &amp; test</h4>
+            <p>Machining · 3D printing · Vibration testing · Data acquisition</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="mono eyebrow-light">06 · Contact</p>
+        <h2>Let's build something that flies.</h2>
+        <p>I'm currently looking for full-time and internship roles in mechanical and aerospace engineering.</p>
+        <div class="contact-links">
+          <!-- EDIT: your email and LinkedIn URL -->
+          <a class="btn btn-light" href="mailto:you@example.com">you@example.com</a>
+          <a class="btn btn-outline-light" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-outline-light" href="assets/Mary_Ajemyan_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Mary Ajemyan</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

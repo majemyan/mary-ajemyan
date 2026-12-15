@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- HOW TO USE: copy this file (e.g. projects/cubesat-bracket.html), fill it in,
+       and point the matching project card on index.html at it. -->
+  <title>Project title | Mary Ajemyan</title>
+  <meta name="description" content="One-sentence summary of the project.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Tinos:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">MA</span> Mary Ajemyan</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <p class="eyebrow">Senior design · UC Irvine</p>   <!-- EDIT -->
+        <h1>Project title goes here</h1>                    <!-- EDIT -->
+        <p class="lede">One or two sentences that sum up the project: what you built, for what purpose, and the headline result.</p>
+
+        <!-- Quick facts: EDIT values -->
+        <dl class="case-facts">
+          <div><dt class="mono">Role</dt><dd>Lead mechanical designer</dd></div>
+          <div><dt class="mono">Timeline</dt><dd>Sep 2025 – Mar 2026</dd></div>
+          <div><dt class="mono">Team</dt><dd>5 engineers</dd></div>
+          <div><dt class="mono">Tools</dt><dd>SolidWorks, ANSYS</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- EDIT: replace with <img class="case-cover" src="../assets/images/your-cover.jpg" alt="..."> -->
+      <div class="case-cover placeholder">Cover image: best render or photo of the final hardware<br><small>assets/images/project-1-cover.jpg</small></div>
+    </div>
+
+    <div class="container case-body">
+      <nav class="case-toc">
+        <span class="mono">On this page</span>
+        <a href="#problem">Problem</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#approach">Approach</a>
+        <a href="#analysis">Analysis</a>
+        <a href="#results">Results</a>
+        <a href="#lessons">Lessons learned</a>
+      </nav>
+
+      <article class="case-content">
+        <section id="problem">
+          <h2>Problem</h2>
+          <p>What needed to be solved, and why did it matter? Give the context a reader needs in 2–4 sentences.</p>
+        </section>
+
+        <section id="requirements">
+          <h2>Requirements &amp; constraints</h2>
+          <ul>
+            <li>Mass budget: ≤ X kg</li>
+            <li>Survive random vibration at X g<sub>rms</sub> (qual level)</li>
+            <li>Operating temperature range: X °C to Y °C</li>
+            <li>Envelope / interface constraints</li>
+          </ul>
+        </section>
+
+        <section id="approach">
+          <h2>Design approach</h2>
+          <p>Walk through the trades you considered and why you chose this design. Engineers reading this want to see your judgment.</p>
+          <div class="figure-row">
+            <figure>
+              <div class="placeholder">Concept sketch / trade study</div>
+              <figcaption>Fig. 1: Caption explaining what the reader should notice.</figcaption>
+            </figure>
+            <figure>
+              <div class="placeholder">CAD render / exploded view</div>
+              <figcaption>Fig. 2: Caption.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="analysis">
+          <h2>Analysis</h2>
+          <p>Hand calcs, FEA, thermal, modal, tolerance stack-ups. Say what you checked, how you set it up (loads, boundary conditions, mesh) and what it showed.</p>
+          <div class="figure-row">
+            <figure>
+              <div class="placeholder">FEA stress plot</div>
+              <figcaption>Fig. 3: Caption with max stress and margin of safety.</figcaption>
+            </figure>
+            <figure>
+              <div class="placeholder">Modal / thermal results</div>
+              <figcaption>Fig. 4: Caption.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <ul class="metrics">
+            <li><strong>−30%</strong><span>mass vs. baseline</span></li>
+            <li><strong>+0.42</strong><span>min. margin of safety</span></li>
+            <li><strong>212 Hz</strong><span>first mode</span></li>
+          </ul>
+          <p>What happened when it was built and tested? Did test results match predictions? Include a photo of real hardware if you have one.</p>
+        </section>
+
+        <section id="lessons">
+          <h2>Lessons learned</h2>
+          <div class="callout">If I did it again, I would… (one honest, specific reflection shows maturity).</div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Mary Ajemyan</span>
+      <a href="../index.html">← Back to portfolio</a>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
